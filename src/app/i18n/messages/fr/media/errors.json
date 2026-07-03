@@ -1,0 +1,10 @@
+{
+  "attendance_photo_forbidden": "Vous ne pouvez pas acceder a cette photo de presence",
+  "file_not_found": "Fichier media introuvable",
+  "forbidden": "Vous ne pouvez pas acceder a ce media",
+  "invalid_photo_type": "La photo de presence doit etre une image JPEG, PNG ou WebP",
+  "not_found": "Media introuvable",
+  "owner_not_found": "Proprietaire du media introuvable",
+  "photo_empty": "La photo de presence est vide",
+  "photo_too_large": "La photo de presence depasse la taille maximale autorisee"
+}

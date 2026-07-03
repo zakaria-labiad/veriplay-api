@@ -1,0 +1,9 @@
+{
+  "authentication_required": "المصادقة مطلوبة",
+  "invalid_access_token": "رمز الوصول غير صالح",
+  "invalid_credentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+  "invalid_refresh_token": "رمز التحديث غير صالح",
+  "invalid_token": "رمز غير صالح",
+  "invalid_token_type": "نوع الرمز غير صالح",
+  "permission_denied": "تم رفض الإذن"
+}

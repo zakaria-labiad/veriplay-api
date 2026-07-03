@@ -1,0 +1,4 @@
+{
+  "field_required": "{field} est requis",
+  "invalid_value": "{field} contient une valeur invalide"
+}

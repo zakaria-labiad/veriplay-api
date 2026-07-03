@@ -1,0 +1,12 @@
+{
+  "assigned_manager_role": "Le manager assigne doit avoir le role Manager",
+  "date_required": "La date est requise",
+  "deleted_not_found": "Match supprime introuvable",
+  "end_before_start": "L'heure de fin du match doit etre apres l'heure de debut",
+  "invalid_date_format": "La date doit utiliser le format DD/MM/YYYY ou YYYY-MM-DD",
+  "not_found": "Match introuvable",
+  "only_assigned_manager_qr_generate": "Seul le manager assigne peut generer les QR codes de ce match",
+  "only_assigned_manager_qr_revoke": "Seul le manager assigne peut revoquer les QR codes de ce match",
+  "only_players_assignable": "Seuls les utilisateurs Joueur peuvent etre assignes a un match",
+  "played_match_locked": "Les matchs joues ne peuvent pas etre modifies ou supprimes"
+}

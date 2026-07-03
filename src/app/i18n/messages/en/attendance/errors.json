@@ -1,0 +1,9 @@
+{
+  "already_confirmed": "Attendance was already confirmed for this checkpoint",
+  "already_voided": "Attendance record is already voided",
+  "invalid_or_expired_qr": "Invalid or expired QR token",
+  "invalid_review_status": "Review status must be Approved or Rejected",
+  "record_not_found": "Attendance record not found",
+  "review_note_required": "A review note is required when attendance is rejected",
+  "voided_cannot_be_reviewed": "Voided attendance cannot be reviewed"
+}

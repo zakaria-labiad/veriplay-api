@@ -1,0 +1,12 @@
+{
+  "assigned_manager_role": "Assigned manager must have the Manager role",
+  "date_required": "Date is required",
+  "deleted_not_found": "Deleted match not found",
+  "end_before_start": "Match end time must be after start time",
+  "invalid_date_format": "Date must use DD/MM/YYYY or YYYY-MM-DD",
+  "not_found": "Match not found",
+  "only_assigned_manager_qr_generate": "Only the assigned manager can generate QR codes for this match",
+  "only_assigned_manager_qr_revoke": "Only the assigned manager can revoke QR codes for this match",
+  "only_players_assignable": "Only Player users can be assigned to a match",
+  "played_match_locked": "Played matches cannot be edited or deleted"
+}

@@ -1,0 +1,12 @@
+{
+  "assigned_manager_role": "يجب أن يكون للمدير المعين دور مدير",
+  "date_required": "التاريخ مطلوب",
+  "deleted_not_found": "لم يتم العثور على المباراة المحذوفة",
+  "end_before_start": "يجب أن يكون وقت نهاية المباراة بعد وقت البداية",
+  "invalid_date_format": "يجب أن يستخدم التاريخ الصيغة DD/MM/YYYY أو YYYY-MM-DD",
+  "not_found": "لم يتم العثور على المباراة",
+  "only_assigned_manager_qr_generate": "يمكن للمدير المعين فقط إنشاء رموز QR لهذه المباراة",
+  "only_assigned_manager_qr_revoke": "يمكن للمدير المعين فقط إلغاء رموز QR لهذه المباراة",
+  "only_players_assignable": "يمكن تعيين المستخدمين بدور لاعب فقط إلى مباراة",
+  "played_match_locked": "لا يمكن تعديل أو حذف المباريات التي تم لعبها"
+}

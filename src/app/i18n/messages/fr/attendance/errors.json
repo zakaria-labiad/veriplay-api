@@ -1,0 +1,9 @@
+{
+  "already_confirmed": "La presence a deja ete confirmee pour ce point de controle",
+  "already_voided": "L'enregistrement de presence est deja annule",
+  "invalid_or_expired_qr": "QR token invalide ou expire",
+  "invalid_review_status": "Le statut de revue doit etre Approved ou Rejected",
+  "record_not_found": "Enregistrement de presence introuvable",
+  "review_note_required": "Une note de revue est requise lorsque la presence est rejetee",
+  "voided_cannot_be_reviewed": "Une presence annulee ne peut pas etre revue"
+}

@@ -1,0 +1,9 @@
+{
+  "already_confirmed": "تم تأكيد الحضور بالفعل لهذه النقطة",
+  "already_voided": "تم إلغاء سجل الحضور بالفعل",
+  "invalid_or_expired_qr": "رمز QR غير صالح أو منتهي الصلاحية",
+  "invalid_review_status": "يجب أن تكون حالة المراجعة موافقا عليها أو مرفوضة",
+  "record_not_found": "لم يتم العثور على سجل الحضور",
+  "review_note_required": "ملاحظة المراجعة مطلوبة عند رفض الحضور",
+  "voided_cannot_be_reviewed": "لا يمكن مراجعة الحضور الملغى"
+}

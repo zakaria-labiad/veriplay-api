@@ -1,0 +1,14 @@
+{
+  "deleted_not_found": "Deleted user not found",
+  "email_exists": "A user with this email already exists",
+  "inactive_or_missing": "Inactive or missing user",
+  "not_found": "User not found",
+  "player_not_found": "Player not found",
+  "sub_admin_administrative_accounts": "Sub-admins cannot manage administrative accounts",
+  "primary_admin_create": "The primary admin account cannot be created",
+  "primary_admin_deactivate": "The primary admin account cannot be deactivated",
+  "primary_admin_delete": "The primary admin account cannot be deleted",
+  "primary_admin_role": "The primary admin role cannot be changed",
+  "delete_self": "You cannot delete your own account",
+  "unknown_role": "Unknown role"
+}

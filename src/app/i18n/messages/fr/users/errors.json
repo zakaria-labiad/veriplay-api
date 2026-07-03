@@ -1,0 +1,14 @@
+{
+  "deleted_not_found": "Utilisateur supprime introuvable",
+  "email_exists": "Un utilisateur avec cet e-mail existe deja",
+  "inactive_or_missing": "Utilisateur inactif ou introuvable",
+  "not_found": "Utilisateur introuvable",
+  "player_not_found": "Joueur introuvable",
+  "sub_admin_administrative_accounts": "Les sous-administrateurs ne peuvent pas gérer les comptes administratifs",
+  "primary_admin_create": "Le compte administrateur principal ne peut pas être créé",
+  "primary_admin_deactivate": "Le compte administrateur principal ne peut pas être désactivé",
+  "primary_admin_delete": "Le compte administrateur principal ne peut pas être supprimé",
+  "primary_admin_role": "Le rôle de l’administrateur principal ne peut pas être modifié",
+  "delete_self": "Vous ne pouvez pas supprimer votre propre compte",
+  "unknown_role": "Role inconnu"
+}

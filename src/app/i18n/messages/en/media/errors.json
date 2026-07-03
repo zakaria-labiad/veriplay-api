@@ -1,0 +1,10 @@
+{
+  "attendance_photo_forbidden": "You cannot access this attendance photo",
+  "file_not_found": "Media file not found",
+  "forbidden": "You cannot access this media",
+  "invalid_photo_type": "Attendance photo must be a JPEG, PNG, or WebP image",
+  "not_found": "Media not found",
+  "owner_not_found": "Media owner not found",
+  "photo_empty": "Attendance photo is empty",
+  "photo_too_large": "Attendance photo exceeds the maximum allowed size"
+}

@@ -1,0 +1,14 @@
+{
+  "deleted_not_found": "لم يتم العثور على المستخدم المحذوف",
+  "email_exists": "يوجد مستخدم بهذا البريد الإلكتروني بالفعل",
+  "inactive_or_missing": "المستخدم غير موجود أو غير نشط",
+  "not_found": "لم يتم العثور على المستخدم",
+  "player_not_found": "لم يتم العثور على اللاعب",
+  "sub_admin_administrative_accounts": "لا يمكن للمسؤولين الفرعيين إدارة الحسابات الإدارية",
+  "primary_admin_create": "لا يمكن إنشاء حساب المسؤول الرئيسي",
+  "primary_admin_deactivate": "لا يمكن تعطيل حساب المسؤول الرئيسي",
+  "primary_admin_delete": "لا يمكن حذف حساب المسؤول الرئيسي",
+  "primary_admin_role": "لا يمكن تغيير دور المسؤول الرئيسي",
+  "delete_self": "لا يمكنك حذف حسابك الخاص",
+  "unknown_role": "دور غير معروف"
+}

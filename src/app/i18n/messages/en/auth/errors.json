@@ -1,0 +1,9 @@
+{
+  "authentication_required": "Authentication required",
+  "invalid_access_token": "Invalid access token",
+  "invalid_credentials": "Invalid email or password",
+  "invalid_refresh_token": "Invalid refresh token",
+  "invalid_token": "Invalid token",
+  "invalid_token_type": "Invalid token type",
+  "permission_denied": "Permission denied"
+}

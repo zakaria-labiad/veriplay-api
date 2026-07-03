@@ -1,0 +1,9 @@
+{
+  "authentication_required": "Authentification requise",
+  "invalid_access_token": "Jeton d'acces invalide",
+  "invalid_credentials": "E-mail ou mot de passe invalide",
+  "invalid_refresh_token": "Jeton de rafraichissement invalide",
+  "invalid_token": "Jeton invalide",
+  "invalid_token_type": "Type de jeton invalide",
+  "permission_denied": "Permission refusee"
+}
